@@ -83,6 +83,9 @@ export function App({ lang }: { lang: Lang }) {
           <a className="mail" href={`mailto:${links.email}`}>
             {links.email}
           </a>
+          <p className="source">
+            <a href={links.source}>{t.sourceLabel}</a>
+          </p>
         </div>
       </footer>
     </>

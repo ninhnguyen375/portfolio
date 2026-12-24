@@ -31,6 +31,7 @@ export interface Content {
   skills: [group: string, items: string][]
   contactTitle: string
   contactText: string
+  sourceLabel: string
   education: string
 }
 
@@ -162,6 +163,7 @@ const vi: Content = {
   ],
   contactTitle: 'Liên hệ',
   contactText: 'Bạn có dự án cần trao đổi thì gửi email cho tôi nhé.',
+  sourceLabel: 'Source code của trang trên GitHub',
   education: 'Tốt nghiệp ngành Công nghệ thông tin, Đại học Sài Gòn. Có thể làm việc bằng tiếng Việt và tiếng Anh.',
 }
 
@@ -294,6 +296,7 @@ const en: Content = {
   ],
   contactTitle: 'Contact',
   contactText: 'Send a short description of the work and I will reply by email.',
+  sourceLabel: 'Source code of this site on GitHub',
   education: 'Bachelor of Engineering in Information Technology, Saigon University. Works in Vietnamese and English.',
 }
 
@@ -301,6 +304,7 @@ export const content: Record<Lang, Content> = { vi, en }
 
 export const links = {
   email: 'ninhnguyen375@gmail.com',
+  source: 'https://github.com/ninhnguyen375/portfolio',
   // Add the LinkedIn profile URL here to show it in the contact section.
   linkedin: '',
 }

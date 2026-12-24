@@ -298,6 +298,10 @@ footer {
   color: var(--paper);
 }
 
+.source {
+  margin-top: 1.5rem;
+}
+
 @media (max-width: 40rem) {
   .wrap {
     width: min(100% - 2.25rem, 56rem);
