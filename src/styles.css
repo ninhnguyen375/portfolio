@@ -1,0 +1,335 @@
+:root {
+  --ink: #16263d;
+  --ink-soft: #46566c;
+  --sky: #eaf0f4;
+  --paper: #ffffff;
+  --tag: #f6c52e;
+  --line: #c5d1db;
+  color-scheme: light;
+  font-family: 'Archivo Variable', system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--sky);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+dl,
+dd,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+p,
+dd {
+  text-wrap: pretty;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  max-width: 24ch;
+  font-size: clamp(2rem, 1.6rem + 1.6vw, 2.8rem);
+  font-weight: 750;
+  font-stretch: 84%;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+}
+
+h2 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  font-stretch: 86%;
+}
+
+h3 {
+  font-size: 1.35rem;
+  font-weight: 650;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid #1f6feb;
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 1;
+  padding: 0.6rem 1rem;
+  background: var(--paper);
+}
+
+.skip:focus {
+  top: 1rem;
+}
+
+.wrap {
+  width: min(100% - 3rem, 56rem);
+  margin-inline: auto;
+}
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--sky);
+}
+
+.top .wrap,
+.top nav,
+.top-links {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem 1.75rem;
+}
+
+.top .wrap {
+  justify-content: space-between;
+  min-height: 3.75rem;
+}
+
+.top a {
+  padding-block: 0.4rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.top nav a {
+  border-bottom: 3px solid transparent;
+  color: var(--ink-soft);
+}
+
+.top nav a:hover,
+.top nav a[aria-current] {
+  color: var(--ink);
+}
+
+.top nav a[aria-current] {
+  border-color: var(--tag);
+}
+
+.top-links a {
+  text-decoration: underline;
+}
+
+section {
+  scroll-margin-top: 3.75rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2rem 4rem;
+  align-items: center;
+  padding-block: 3rem 1rem;
+}
+
+.hero img {
+  border-radius: 50%;
+}
+
+.who {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.who span {
+  color: var(--ink-soft);
+}
+
+.hero p:not(.who) {
+  max-width: 62ch;
+  margin-top: 1.25rem;
+}
+
+.mail {
+  display: inline-block;
+  margin-top: 1.5rem;
+  font-size: 1.2rem;
+  font-weight: 650;
+}
+
+#experience,
+#skills {
+  padding-top: 3.5rem;
+}
+
+.note {
+  margin-top: 0.4rem;
+  color: var(--ink-soft);
+}
+
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  gap: 0.75rem 2.5rem;
+  padding-block: 1.6rem;
+}
+
+.project + .project {
+  border-top: 1px solid var(--line);
+}
+
+.done {
+  margin-top: 0.6rem;
+}
+
+.project .points {
+  margin-top: 0.25rem;
+}
+
+.group-title {
+  margin-top: 2.5rem;
+  font-size: 1.4rem;
+}
+
+.project h4 {
+  font-size: 1.2rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.project-client {
+  color: var(--ink-soft);
+}
+
+.points li {
+  position: relative;
+  padding-left: 1.1rem;
+}
+
+.points li + li {
+  margin-top: 0.35rem;
+}
+
+.points li::before {
+  position: absolute;
+  top: 0.65em;
+  left: 0;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: #7f9dc0;
+  content: '';
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.9rem;
+}
+
+.tags li {
+  padding: 0.15rem 0.7rem;
+  border-radius: 99px;
+  background: #cfdde8;
+  font-size: 0.92rem;
+  font-weight: 550;
+}
+
+.skills dl {
+  margin-top: 1rem;
+}
+
+.skills dl div {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: 0.2rem 1.25rem;
+  padding-block: 0.6rem;
+}
+
+.skills dt {
+  font-weight: 650;
+}
+
+.education {
+  margin-top: 1.5rem;
+}
+
+footer {
+  margin-top: 5rem;
+  padding-block: 3.5rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+@media (max-width: 40rem) {
+  .wrap {
+    width: min(100% - 2.25rem, 56rem);
+  }
+
+  .top .wrap,
+  .top nav {
+    gap: 0.9rem;
+  }
+
+  .top a {
+    font-size: 0.95rem;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 1.5rem 0;
+  }
+
+  .hero img {
+    order: -1;
+    width: 7rem;
+  }
+
+  .project,
+  .skills dl div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
